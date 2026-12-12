@@ -1,6 +1,6 @@
 # Duality VPN build artifacts
 
-The files that the builds of the [Duality VPN](https://dualityvpn.io) repositories download: the
+The files that the builds of the [Duality VPN](https://dualityvpn.io/?utm_source=github&utm_medium=readme&utm_campaign=open-source&utm_content=artifacts) repositories download: the
 tunnel libraries of the apps and the IP geolocation databases of the backend. Each one is a
 release asset here, and each repository that uses one names the release and the SHA-256 of the
 file in its `external.lock`. Nothing here is the operator's configuration.
